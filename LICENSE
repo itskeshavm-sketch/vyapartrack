@@ -19,16 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-## Scope
-
-This licence covers the source written for this project: everything under
-`src/`, `public/`, `server/`, `scripts/` and the Java/Kotlin sources under
-`android/app/src/main/java/`.
-
-It does **not** cover the prebuilt third-party binaries vendored in
-`android/app/libs/` and `android/app/src/main/jniLibs/`. Those are components of
-an external WhatsApp client library and carry their own terms. See
-`THIRD-PARTY.md`. Do not assume the MIT grant above extends to them.

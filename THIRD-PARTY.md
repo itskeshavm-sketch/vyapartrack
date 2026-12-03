@@ -16,6 +16,11 @@ A repository that grants MIT over the whole tree while shipping opaque binaries
 is making a claim it cannot support. This file narrows the claim to the code
 that was actually written here.
 
+**Scope of the MIT licence in `LICENSE`:** it covers the source written for this
+project — everything under `src/`, `public/`, `server/`, `scripts/`, and the
+Java/Kotlin sources under `android/app/src/main/java/`. It does **not** cover the
+prebuilt third-party binaries listed in the table above.
+
 ## Before redistributing
 
 If you intend to publish or redistribute an APK built from this repository,
